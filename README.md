@@ -16,10 +16,7 @@
 
 ### About Me
 
-Petroleum Engineer and full-stack software developer focused on building computational tools, predictive maintenance platforms, and 3D subsurface visualizations for the energy sector.
-
-- **Core Intersection:** Combining classical petroleum engineering equations (API cementing standards, hydraulics, directional drilling, material balance) with modern web stacks and machine learning.
-- **Current Research:** Developing an AI-integrated web platform for oil well cementing design and hydraulic simulation, alongside reservoir diagenetic studies on the Yamama Formation in Nasiriyah Oilfield.
+Hussain Abdullah Yaqoub is a Petroleum Engineering graduate and Full-Stack Software Developer operating under Uvvvo. His work sits at the intersection of applied engineering, artificial intelligence, and modern software architecture—focusing on the design and development of industrial simulation tools, data-driven web platforms, and scalable full-stack applications. Combining analytical engineering rigor with clean UI/UX principles, he builds reliable, performance-oriented digital systems designed to solve practical technical problems.
 
 ---
 
