@@ -65,8 +65,8 @@ Hussain Abdullah Yaqoub is a Petroleum Engineering graduate and Full-Stack Softw
 
 <div align="center">
 
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=Uvvvo&show_icons=true&border_color=245E4C&bg_color=090D10&title_color=00A39A&icon_color=006C68&text_color=F8F7F1&ring_color=00A39A" alt="Uvvvo GitHub Stats" />
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Uvvvo&layout=compact&border_color=245E4C&bg_color=090D10&title_color=00A39A&text_color=F8F7F1&langs_count=8" alt="Top Languages" />
+<img height="175" src="https://github-stats-extended.vercel.app/api?username=Uvvvo&show_icons=true&border_color=245E4C&bg_color=090D10&title_color=00A39A&icon_color=006C68&text_color=F8F7F1&ring_color=00A39A" alt="Uvvvo GitHub Stats" />
+<img height="175" src="https://github-stats-extended.vercel.app/api/top-langs?username=Uvvvo&layout=compact&border_color=245E4C&bg_color=090D10&title_color=00A39A&text_color=F8F7F1&langs_count=8" alt="Top Languages" />
 
 <br/>
 
