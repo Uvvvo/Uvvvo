@@ -1,8 +1,7 @@
 <div align="center">
 
 <!-- Custom Header Banner (Vector SVG with Raven Emblem) -->
-<img src="./banner.svg" width="100%" alt="Hussain Abdullah - Petroleum Engineer & Full-Stack Software Developer" />
-
+<img src="./banner.svg?v=2" width="100%" alt="Hussain Abdullah - Petroleum Engineer & Full-Stack Software Developer" />
 <br/>
 
 <!-- Status & Identity Badges -->
